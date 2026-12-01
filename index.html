@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pizza Vincent · Pizzas artisanales à emporter à Saint-Cannat</title>
+  <meta name="description" content="Pizza Vincent, pizzeria familiale et artisanale place Gambetta à Saint-Cannat. Pâte fine, sauce tomate maison, 32 recettes en deux tailles. Du mardi au dimanche dès 17h : 06 08 52 71 97.">
+  <meta name="theme-color" content="#F4ECDD">
+  <meta property="og:type" content="restaurant">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Pizza Vincent · Saint-Cannat">
+  <meta property="og:description" content="Pizzas artisanales à pâte fine, sauce tomate maison et saveurs de Provence. Place Gambetta, à emporter.">
+  <meta property="og:image" content="assets/img/hero.webp">
+  <link rel="icon" href="assets/img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=DM+Serif+Display:ital@0;1&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/hero.webp" fetchpriority="high">
+  <link rel="stylesheet" href="assets/style.css">
+  <script>
+    // thème : choix mémorisé, sinon clair (« le jour ») par défaut
+    (function () {
+      var d = document.documentElement, t;
+      d.classList.add("js");
+      try { t = localStorage.getItem("vincent-theme"); } catch (e) {}
+      d.dataset.theme = (t === "dark") ? "dark" : "light";
+    })();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Pizza Vincent",
+    "description": "Pizzeria familiale et artisanale à emporter, à Saint-Cannat",
+    "servesCuisine": ["Pizza"],
+    "telephone": "+33608527197",
+    "email": "pizzavincent@gmail.com",
+    "url": "https://www.pizzavincent.fr/",
+    "priceRange": "€",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "7 place Gambetta",
+      "postalCode": "13760",
+      "addressLocality": "Saint-Cannat",
+      "addressCountry": "FR"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "17:00", "closes": "22:00" }
+    ]
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<div class="progress" aria-hidden="true"></div>
+
+<header class="topbar" id="top">
+  <a href="#top" class="brand" aria-label="Pizza Vincent, retour en haut">
+    <img src="assets/img/logo.webp" alt="" width="600" height="600">
+    <span>Pizza Vincent</span>
+  </a>
+  <nav class="topnav" aria-label="Navigation principale">
+    <a href="#maison">La maison</a>
+    <a href="#incontournables">Incontournables</a>
+    <a href="#carte">La carte</a>
+    <a href="#evenements">Événements</a>
+    <a href="#infos">Nous trouver</a>
+  </nav>
+  <span class="status" data-status>Horaires</span>
+  <button type="button" class="theme-toggle" data-theme-toggle aria-label="Passer en mode soir">
+    <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+  </button>
+  <a class="btn btn-red btn-sm topbar-call" href="tel:+33608527197">Commander · 06 08 52 71 97</a>
+</header>
+
+<main id="contenu">
+
+  <!-- ============ OUVERTURE ============ -->
+  <section class="hero" aria-label="Bienvenue chez Pizza Vincent">
+    <div class="hero-copy">
+      <p class="kicker reveal">Pizzeria artisanale · Saint-Cannat</p>
+      <h1 class="reveal">
+        <span class="hand">Chez</span>
+        Pizza <em>Vincent</em>
+      </h1>
+      <p class="hero-tag reveal">Pâte fine et croustillante, sauce tomate maison et un peu de Provence dans chaque part. Place Gambetta, du mardi au dimanche dès&nbsp;17h.</p>
+      <div class="hero-actions reveal">
+        <a class="btn btn-red" href="tel:+33608527197">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          Commander · 06 08 52 71 97
+        </a>
+        <a class="btn btn-line" href="#carte">Voir la carte</a>
+      </div>
+      <p class="hero-note reveal"><span class="status" data-status>Horaires</span><span class="sep" aria-hidden="true">·</span> À emporter</p>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="hero-disc">
+        <img src="assets/img/hero.webp" alt="Pizza dorée à la sortie du four, tomates cerises et romarin" width="1800" height="1200" fetchpriority="high">
+      </div>
+      <img class="hero-stamp" src="assets/img/logo.webp" alt="" width="600" height="600">
+      <p class="hero-sticker" aria-hidden="true">depuis<br><b>20 ans</b><br>au four</p>
+    </div>
+  </section>
+
+  <!-- bandeau défilant -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>Pâte fine</span><i>✺</i><span>Sauce tomate maison</span><i>✺</i><span>Cuite à la commande</span><i>✺</i><span>Herbes de Provence</span><i>✺</i><span>Petite ou grande</span><i>✺</i><span>Place Gambetta</span><i>✺</i>
+      <span>Pâte fine</span><i>✺</i><span>Sauce tomate maison</span><i>✺</i><span>Cuite à la commande</span><i>✺</i><span>Herbes de Provence</span><i>✺</i><span>Petite ou grande</span><i>✺</i><span>Place Gambetta</span><i>✺</i>
+    </div>
+  </div>
+
+  <!-- ============ CONSEIL COMMANDE ============ -->
+  <aside class="tip-wrap" aria-label="Conseil pour commander">
+    <div class="wrap">
+      <p class="tip reveal">
+        <span class="hand">Le bon plan&nbsp;:</span>
+        appelez tôt, entre <b>17h et 18h</b>, pour choisir votre créneau. Les soirs de match ou de grosse affluence, vous pouvez même réserver vos pizzas la veille.
+        <a class="link" href="tel:+33608527197">06 08 52 71 97</a>
+      </p>
+    </div>
+  </aside>
+
+  <!-- ============ LE SAVOIR-FAIRE ============ -->
+  <section class="sec" id="maison" aria-labelledby="geste-title">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="kicker">Fait sur place, cuit en direct</p>
+        <h2 class="h2" id="geste-title">Une pizza <em>de chez nous</em></h2>
+        <p class="lead">Nos pizzas sont fabriquées sur place et cuites à la commande&nbsp;: c'est le secret d'une pâte fine et croustillante et d'un fromage fondant à souhait.</p>
+      </header>
+      <div class="geste-track">
+        <div class="geste-media" aria-hidden="true">
+          <img class="is-active" src="assets/img/tomates.webp" alt="" width="1200" height="1726" loading="lazy" decoding="async">
+          <img src="assets/img/pate.webp" alt="" width="1200" height="748" loading="lazy" decoding="async">
+          <img src="assets/img/garniture.webp" alt="" width="1200" height="800" loading="lazy" decoding="async">
+          <img src="assets/img/four.webp" alt="" width="1400" height="935" loading="lazy" decoding="async">
+          <p class="geste-count"><b data-geste-n>01</b> / 04</p>
+        </div>
+        <ol class="geste-steps">
+          <li data-step="0">
+            <span class="num" aria-hidden="true">01</span>
+            <h3>La sauce tomate</h3>
+            <p>Travaillée avec soin et préparée pour accompagner chaque recette, elle fait ressortir les arômes provençaux. C'est elle qui donne à nos pizzas le goût de la région.</p>
+          </li>
+          <li data-step="1">
+            <span class="num" aria-hidden="true">02</span>
+            <h3>Une pâte fine</h3>
+            <p>Préparée sur place, abaissée finement pour une pizza croustillante. Petite ou grande, selon votre faim.</p>
+          </li>
+          <li data-step="2">
+            <span class="num" aria-hidden="true">03</span>
+            <h3>Des produits choisis</h3>
+            <p>Champignons et poivrons frais, ail frais, magret fumé, brousse, reblochon… Des produits simples et de qualité, puis une pincée d'herbes de Provence et des olives.</p>
+          </li>
+          <li data-step="3">
+            <span class="num" aria-hidden="true">04</span>
+            <h3>Cuite à la commande</h3>
+            <p>Votre pizza n'est enfournée qu'au moment de votre commande. Vous la récupérez bien chaude, prête à partager.</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ INCONTOURNABLES ============ -->
+  <section class="sec sec-tint" id="incontournables" aria-labelledby="sig-title">
+    <div class="wrap">
+      <header class="sec-head with-nav reveal">
+        <div class="stack">
+          <p class="kicker">Les préférées des habitués</p>
+          <h2 class="h2" id="sig-title">Nos <em>incontournables</em></h2>
+        </div>
+        <div class="rail-nav" data-rail-nav="sig">
+          <button type="button" data-dir="-1" aria-label="Pizzas précédentes">←</button>
+          <button type="button" data-dir="1" aria-label="Pizzas suivantes">→</button>
+        </div>
+      </header>
+      <div class="rail" id="sig" tabindex="0" aria-label="Pizzas incontournables, faites défiler">
+        <article class="dish-card reveal">
+          <div class="ph"><img src="assets/img/artichaut.webp" alt="Pizza garnie, illustration de L'Artichaut" width="900" height="600" loading="lazy" decoding="async"><span class="badge badge-new">Nouveauté</span></div>
+          <h3>L'Artichaut</h3>
+          <p>Base tomate, cœurs d'artichauts, jambon cru, fromage de chèvre, emmental. Inspirée de nos voyages en Italie.</p>
+          <p class="sizes"><span>Grande <b>15 €</b></span><span>Petite <b>13,50 €</b></span></p>
+        </article>
+        <article class="dish-card reveal">
+          <div class="ph"><img src="assets/img/royale.webp" alt="Pizza au jambon et champignons, illustration de La Royale" width="900" height="600" loading="lazy" decoding="async"><span class="badge">Grand classique</span></div>
+          <h3>La Royale</h3>
+          <p>Base tomate, champignons frais, jambon cuit, emmental, herbes de Provence, olives.</p>
+          <p class="sizes"><span>Grande <b>11,50 €</b></span><span>Petite <b>10 €</b></span></p>
+        </article>
+        <article class="dish-card reveal">
+          <div class="ph"><img src="assets/img/maya.webp" alt="Pizza blanche au fromage frais, illustration de La Maya" width="900" height="1200" loading="lazy" decoding="async"><span class="badge">Coup de cœur</span></div>
+          <h3>La Maya</h3>
+          <p>Base crème fraîche, fromage de chèvre, un filet de miel, amandes effilées, emmental.</p>
+          <p class="sizes"><span>Grande <b>12 €</b></span><span>Petite <b>11 €</b></span></p>
+        </article>
+        <article class="dish-card reveal">
+          <div class="ph"><img src="assets/img/perigourdine.webp" alt="Pizza garnie sur planche, illustration de La Périgourdine" width="1000" height="1208" loading="lazy" decoding="async"></div>
+          <h3>La Périgourdine</h3>
+          <p>Magrets de canard fumés, champignons frais, mozza, emmental, touches de crème. Recette d'un ami pizzaiolo de Salon-de-Provence.</p>
+          <p class="sizes"><span>Grande <b>14 €</b></span><span>Petite <b>13 €</b></span></p>
+        </article>
+        <article class="dish-card reveal">
+          <div class="ph"><img src="assets/img/napolitaine.webp" alt="Pizza aux olives, illustration de La Napolitaine" width="900" height="600" loading="lazy" decoding="async"><span class="badge">Grand classique</span></div>
+          <h3>La Napolitaine</h3>
+          <p>Base tomate, anchois, mozza, emmental, herbes de Provence, olives.</p>
+          <p class="sizes"><span>Grande <b>12 €</b></span><span>Petite <b>11 €</b></span></p>
+        </article>
+        <article class="dish-card reveal">
+          <div class="ph"><img src="assets/img/tartiflette.webp" alt="Pizza au fromage fondant, illustration de La Tartiflette" width="900" height="604" loading="lazy" decoding="async"></div>
+          <h3>La Tartiflette</h3>
+          <p>Base crème fraîche, oignons, lardons, reblochon, emmental.</p>
+          <p class="sizes"><span>Grande <b>13 €</b></span><span>Petite <b>12 €</b></span></p>
+        </article>
+        <article class="dish-card reveal">
+          <div class="ph"><img src="assets/img/tres-viande.webp" alt="Pizza garnie de viande, illustration de La Très Viande" width="900" height="599" loading="lazy" decoding="async"><span class="badge">Création maison</span></div>
+          <h3>La Très Viande</h3>
+          <p>Base tomate, viande de bœuf, chorizo, lardons, emmental, herbes de Provence, olives.</p>
+          <p class="sizes"><span>Grande <b>14 €</b></span><span>Petite <b>13 €</b></span></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LA CARTE ============ -->
+  <section class="sec" id="carte" aria-labelledby="carte-title">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="kicker">32 recettes · deux tailles · à emporter</p>
+        <h2 class="h2" id="carte-title">La <em>carte</em></h2>
+      </header>
+
+      <div class="carte-tools reveal">
+        <div class="tabs" role="tablist" aria-label="Catégories de pizzas">
+          <button role="tab" aria-selected="true" aria-controls="menu-list" data-tab="tomate">Sauce tomate</button>
+          <button role="tab" aria-selected="false" aria-controls="menu-list" data-tab="creme">Crème fraîche</button>
+          <button role="tab" aria-selected="false" aria-controls="menu-list" data-tab="vege">Végétariennes</button>
+          <button role="tab" aria-selected="false" aria-controls="menu-list" data-tab="maison">Créations maison</button>
+        </div>
+        <label class="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+          <span class="sr-only">Chercher un ingrédient</span>
+          <input type="search" placeholder="Un ingrédient ? chèvre, chorizo…" data-menu-search autocomplete="off">
+        </label>
+      </div>
+
+      <div class="menu-paper">
+        <div class="menu-legend" aria-hidden="true"><span></span><span>Grande</span><span>Petite</span></div>
+        <ul class="menu" id="menu-list" role="tabpanel" aria-live="polite"></ul>
+        <p class="menu-empty" hidden>Aucune pizza ne contient cet ingrédient… mais demandez à Vincent, il trouvera une idée&nbsp;!</p>
+      </div>
+
+      <div class="carte-foot">
+        <p class="small">Toutes nos pizzas sont parsemées d'herbes de Provence et garnies d'olives. <span class="leaf-inline" aria-hidden="true"></span> = végétarienne.</p>
+        <a class="btn btn-red" href="tel:+33608527197">Commander par téléphone</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BOISSONS ============ -->
+  <section class="sec sec-olive" id="boissons" aria-labelledby="boissons-title">
+    <div class="wrap boissons">
+      <div class="boissons-text reveal">
+        <p class="kicker">Pour accompagner</p>
+        <h2 class="h2" id="boissons-title">Les <em>boissons</em></h2>
+        <p class="lead">Un vin du coin pour l'apéro, une bière aixoise ou un soda pour les petits&nbsp;: de quoi compléter la commande.</p>
+      </div>
+      <div class="boissons-cards">
+        <div class="slate reveal">
+          <h3 class="hand">Vins de la Montaurone</h3>
+          <ul class="drinks">
+            <li><span>Rouge, méditerranée</span><i></i><b>9 €</b></li>
+            <li><span>Rosé frais, méditerranée</span><i></i><b>9 €</b></li>
+            <li><span>Blanc frais, cuvée réservée</span><i></i><b>10 €</b></li>
+          </ul>
+        </div>
+        <div class="slate reveal">
+          <h3 class="hand">Bières &amp; softs</h3>
+          <ul class="drinks">
+            <li><span>Bière Petite Aixoise (33 cl)</span><i></i><b>4,50 €</b></li>
+            <li><span>Leffe, Desperados (25 cl)</span><i></i><b>2,50 €</b></li>
+            <li><span>Heineken (25 cl)</span><i></i><b>2 €</b></li>
+            <li><span>Coca / Oasis bouteille (1,5 l)</span><i></i><b>4,50 €</b></li>
+            <li><span>Soda (33 cl)</span><i></i><b>1,50 €</b></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HISTOIRE ============ -->
+  <section class="sec" id="histoire" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="story">
+        <figure class="story-photo reveal">
+          <img src="assets/img/table.webp" alt="Une tablée qui partage des pizzas" width="1000" height="1500" loading="lazy" decoding="async">
+          <figcaption class="hand">une histoire de famille</figcaption>
+        </figure>
+        <div class="story-text reveal">
+          <p class="kicker">Notre histoire</p>
+          <h2 class="h2" id="story-title">Une passion <em>de famille</em></h2>
+          <p>Pizza Vincent est une entreprise familiale et artisanale. Vincent, pizzaiolo depuis plus de 20 ans, est avant tout un commerçant passionné, soucieux du choix de ses produits.</p>
+          <p>À côté des grands classiques (Royale, Napolitaine, Fromage) et des Flam sur crème fraîche, il a imaginé au fil des années ses propres recettes&nbsp;: l'Aveyronnaise, la Gratinée, la Très Viande, la Très Poisson, la Maya et son chèvre au miel, l'Indienne, la Brousse-Chorizo… et cette année, l'Artichaut.</p>
+          <blockquote>«&nbsp;Faire une bonne pizza, avec passion, et faire vivre notre commerce au cœur du village.&nbsp;»</blockquote>
+        </div>
+      </div>
+      <div class="figures">
+        <div class="reveal"><strong>20</strong><span>ans et plus au four</span></div>
+        <div class="reveal"><strong>32</strong><span>recettes à la carte</span></div>
+        <div class="reveal"><strong>2</strong><span>tailles : petite ou grande</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ÉVÉNEMENTS ============ -->
+  <section class="sec sec-provence" id="evenements" aria-labelledby="event-title">
+    <div class="provence-bg" aria-hidden="true"><img src="assets/img/lavande.webp" alt="" width="1600" height="1067" loading="lazy" decoding="async"></div>
+    <div class="wrap">
+      <div class="event-card reveal">
+        <p class="kicker">Commandes de groupe</p>
+        <h2 class="h2" id="event-title">Vos soirées, <em>on s'en occupe</em></h2>
+        <p class="lead">Prévenus à l'avance, nous préparons les pizzas de vos grandes occasions.</p>
+        <ul class="event-list">
+          <li>Anniversaires</li>
+          <li>Enterrements de vie de garçon</li>
+          <li>Lendemains de mariage</li>
+          <li>Buffets &amp; apéritifs</li>
+          <li>Repas de comité d'entreprise</li>
+          <li>Soirs de match</li>
+        </ul>
+        <p class="small">Factures et notes de repas sur demande.</p>
+        <a class="btn btn-red" href="tel:+33608527197">Préparer ma commande</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALERIE ============ -->
+  <section class="sec" id="galerie" aria-labelledby="gal-title">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="kicker">L'heure de la pizza</p>
+        <h2 class="h2" id="gal-title">À partager <em>sans modération</em></h2>
+      </header>
+      <div class="gallery">
+        <button type="button" data-full="assets/img/g1.webp"><img src="assets/img/g1.webp" alt="Pizza colorée sur la table" width="900" height="600" loading="lazy" decoding="async"></button>
+        <button type="button" data-full="assets/img/g2.webp"><img src="assets/img/g2.webp" alt="Pizza partagée sur une planche en bois" width="1000" height="800" loading="lazy" decoding="async"></button>
+        <button type="button" data-full="assets/img/g3.webp"><img src="assets/img/g3.webp" alt="Une part de pizza au fromage filant" width="1000" height="1500" loading="lazy" decoding="async"></button>
+        <button type="button" data-full="assets/img/g5.webp"><img src="assets/img/g5.webp" alt="Pizza roquette sur une planche" width="1000" height="667" loading="lazy" decoding="async"></button>
+        <button type="button" data-full="assets/img/g4.webp"><img src="assets/img/g4.webp" alt="Pizza découpée à table" width="1000" height="1500" loading="lazy" decoding="async"></button>
+        <button type="button" data-full="assets/img/g6.webp"><img src="assets/img/g6.webp" alt="Pizza aux poivrons et olives" width="1000" height="667" loading="lazy" decoding="async"></button>
+        <button type="button" data-full="assets/img/g8.webp"><img src="assets/img/g8.webp" alt="Pizza garnie de légumes" width="1000" height="1250" loading="lazy" decoding="async"></button>
+        <button type="button" data-full="assets/img/g7.webp"><img src="assets/img/g7.webp" alt="Pizza au pepperoni dans sa boîte" width="1000" height="662" loading="lazy" decoding="async"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ INFOS ============ -->
+  <section class="sec sec-tint" id="infos" aria-labelledby="infos-title">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="kicker">À emporter · au centre du village</p>
+        <h2 class="h2" id="infos-title">Place <em>Gambetta</em></h2>
+      </header>
+      <div class="infos">
+        <div class="reveal">
+          <h3>Horaires</h3>
+          <table class="hours">
+            <caption class="sr-only">Horaires d'ouverture</caption>
+            <tr data-day="2"><th scope="row">Mardi</th><td>dès 17h</td></tr>
+            <tr data-day="3"><th scope="row">Mercredi</th><td>dès 17h</td></tr>
+            <tr data-day="4"><th scope="row">Jeudi</th><td>dès 17h</td></tr>
+            <tr data-day="5"><th scope="row">Vendredi</th><td>dès 17h</td></tr>
+            <tr data-day="6"><th scope="row">Samedi</th><td>dès 17h</td></tr>
+            <tr data-day="0"><th scope="row">Dimanche</th><td>dès 17h</td></tr>
+            <tr data-day="1"><th scope="row">Lundi</th><td>Fermé</td></tr>
+          </table>
+          <p class="small">Astuce&nbsp;: commandez entre 17h et 18h pour avoir le choix du créneau.</p>
+        </div>
+        <div class="reveal">
+          <h3>Adresse</h3>
+          <address>7 place Gambetta<br>13760 Saint-Cannat</address>
+          <h3>Commander</h3>
+          <div class="contact-lines">
+            <a class="tel" href="tel:+33608527197">06 08 52 71 97</a>
+            <a class="tel tel-2" href="tel:+33442506366">04 42 50 63 66</a>
+            <a class="small" href="mailto:pizzavincent@gmail.com">pizzavincent@gmail.com</a>
+          </div>
+          <a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&amp;destination=7+Place+Gambetta+13760+Saint-Cannat" target="_blank" rel="noopener">Itinéraire</a>
+        </div>
+        <div class="map reveal">
+          <iframe title="Plan d'accès à Pizza Vincent, 7 place Gambetta, Saint-Cannat" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=PizzaVincent%2C%207%20Place%20Gambetta%2C%2013760%20Saint-Cannat&amp;z=17&amp;output=embed"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <img src="assets/img/logo.webp" alt="Pizza Vincent, Saint-Cannat" width="600" height="600" loading="lazy" decoding="async">
+  <p class="hand footer-hand">À ce soir sur la place&nbsp;!</p>
+  <p class="small">Pizza Vincent · 7 place Gambetta, 13760 Saint-Cannat · à emporter</p>
+  <p class="small"><a href="tel:+33608527197">06 08 52 71 97</a> · <a href="tel:+33442506366">04 42 50 63 66</a> · <a href="mailto:pizzavincent@gmail.com">pizzavincent@gmail.com</a></p>
+  <p class="credits">Photos d'illustration : <a href="https://unsplash.com/" target="_blank" rel="noopener">Unsplash</a></p>
+</footer>
+
+<nav class="actionbar" aria-label="Actions rapides">
+  <a href="#carte">La carte</a>
+  <a href="tel:+33608527197" class="call">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+    Commander
+  </a>
+  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=7+Place+Gambetta+13760+Saint-Cannat" target="_blank" rel="noopener">Y aller</a>
+</nav>
+
+<dialog class="lightbox" id="lightbox">
+  <img alt="">
+  <button type="button" class="lightbox-close" aria-label="Fermer">×</button>
+</dialog>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
