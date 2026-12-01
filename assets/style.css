@@ -393,3 +393,15 @@ img.fade-in.is-loaded { opacity: 1; }
   .sec-head.with-nav { grid-template-columns: 1fr; }
   .rail-nav { display: none; }
 }
+
+/* carte « Nouveauté » sans photo : on n'illustre pas une pizza avec une photo qui ne lui ressemble pas */
+.dish-card .ph-type {
+  display: grid; place-content: center; text-align: center; gap: 6px; padding: 18px;
+  background: var(--red) radial-gradient(circle at 30% 25%, rgba(255,255,255,.18), transparent 55%);
+  color: var(--on-red);
+}
+.ph-type .hand { font-size: 30px; line-height: 1; color: var(--ochre); transform: rotate(-6deg); }
+.ph-type b { font: 400 clamp(30px, 4vw, 38px)/1 var(--f-display); font-style: italic; }
+.ph-type small { font: 600 11px/1.3 var(--f-text); letter-spacing: .12em; text-transform: uppercase; opacity: .85; }
+.dish-new { outline: 2px solid var(--red); outline-offset: -2px; }
+.credits { max-width: 860px; line-height: 1.6; }
