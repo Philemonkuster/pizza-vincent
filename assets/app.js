@@ -157,7 +157,7 @@ renderMenu();
 
 // ---------- Ouvert / fermé (heure de Paris) ----------
 // jour (0 = dimanche) -> créneaux en minutes depuis minuit.
-// Ouverture à 17h du mardi au dimanche. L'heure de fermeture (22h) est à confirmer avec Vincent.
+// Du mardi au dimanche de 17h à 22h, fermé le lundi.
 const OPEN = 17 * 60, CLOSE = 22 * 60;
 const SLOTS = { 0: [[OPEN, CLOSE]], 1: [], 2: [[OPEN, CLOSE]], 3: [[OPEN, CLOSE]], 4: [[OPEN, CLOSE]], 5: [[OPEN, CLOSE]], 6: [[OPEN, CLOSE]] };
 const fmt = m => `${Math.floor(m / 60)}h${m % 60 ? String(m % 60).padStart(2, "0") : ""}`;
