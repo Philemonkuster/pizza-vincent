@@ -405,3 +405,42 @@ img.fade-in.is-loaded { opacity: 1; }
 .ph-type small { font: 600 11px/1.3 var(--f-text); letter-spacing: .12em; text-transform: uppercase; opacity: .85; }
 .dish-new { outline: 2px solid var(--red); outline-offset: -2px; }
 .credits { max-width: 860px; line-height: 1.6; }
+
+/* ---------- Carte : une vignette par pizza ---------- */
+.menu li { display: grid; grid-template-columns: 76px 1fr; gap: 16px; align-items: center; }
+.pz-ph {
+  width: 76px; height: 76px; border-radius: 50%; overflow: hidden; flex: none; padding: 0;
+  border: 3px solid var(--bg); box-shadow: 0 0 0 1px var(--line), 0 8px 16px -10px rgba(60, 35, 15, .5);
+  background: var(--bg-2);
+}
+button.pz-ph { cursor: zoom-in; }
+.pz-ph img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s var(--ease); }
+button.pz-ph:hover img { transform: scale(1.12) rotate(6deg); }
+/* pastille en attendant la photo : rouge = base tomate, crème = base crème fraîche */
+.pz-type { display: grid; place-items: center; text-align: center; padding: 6px; background: var(--red) radial-gradient(circle at 30% 25%, rgba(255,255,255,.2), transparent 60%); color: var(--on-red); }
+.pz-type.is-creme { background: #F1E2C2 radial-gradient(circle at 30% 25%, rgba(255,255,255,.6), transparent 60%); color: #7A4A12; }
+.pz-type span { font: 700 15px/1 var(--f-hand); overflow-wrap: anywhere; }
+@media (min-width: 600px) { .menu li { grid-template-columns: 92px 1fr; } .pz-ph { width: 92px; height: 92px; } .pz-type span { font-size: 17px; } }
+.ph-type.is-creme { background: #F1E2C2 radial-gradient(circle at 30% 25%, rgba(255,255,255,.6), transparent 55%); color: #7A4A12; }
+.ph-type.is-creme .hand { color: var(--red); }
+.menu-legend { padding-left: 92px; }
+.pz-type span { overflow-wrap: normal; hyphens: auto; -webkit-hyphens: auto; }
+.pz-type.is-long span { font-size: 13px; }
+@media (min-width: 600px) { .pz-type.is-long span { font-size: 14px; } }
+@media (max-width: 599px) {
+  .menu-paper { padding: 14px 14px 6px; }
+  .menu li { grid-template-columns: 58px 1fr; gap: 12px; }
+  .pz-ph { width: 58px; height: 58px; border-width: 2px; }
+  .pz-type span { font-size: 12px; }
+  .pz-type.is-long span { font-size: 10.5px; }
+  .menu .row, .menu-legend { grid-template-columns: 1fr 46px 46px; gap: 6px; }
+  .menu-legend { padding-left: 70px; font-size: 10px; letter-spacing: .08em; }
+  .menu h4 { font-size: 19px; }
+  .menu .price { font-size: 14px; }
+  .menu p { font-size: 14px; }
+}
+.menu .price { white-space: nowrap; }
+@media (max-width: 599px) {
+  .menu .row, .menu-legend { grid-template-columns: 1fr 54px 54px; gap: 4px; }
+  .menu .price { font-size: 13px; }
+}

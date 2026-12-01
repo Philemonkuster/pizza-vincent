@@ -45,6 +45,19 @@ const MENU = {
     ["La 4 Fro. Blanche", "14", "12,50", "mozzarella, fromage de chèvre, reblochon, emmental", "v"],
   ],
 };
+// Photos des pizzas (fichiers dans assets/img/pizzas/). Pour en ajouter une : déposer
+// le fichier carré (720 × 720 conseillé) et ajouter une ligne ici, rien d'autre à changer.
+// Une pizza sans photo affiche une pastille à son nom.
+const PHOTOS = {
+  "La Fromage": "fromage.webp",
+  "La Napolitaine": "napolitaine.webp",
+  "La Mexicaine": "mexicaine.webp",
+  "La 4 Fromages": "quatre-fromages.webp",
+  "La Très Viande": "tres-viande.webp",
+  "La Flam.": "flam.webp",
+  "La Tartiflette": "tartiflette.webp",
+};
+
 const ALL = [
   ...MENU.tomate.map(p => [...p, "tomate"]),
   ...MENU.creme.map(p => [...p, "crème"]),
@@ -76,15 +89,26 @@ function renderMenu() {
   // une recherche porte sur toute la carte, sinon on affiche l'onglet choisi
   const items = q ? ALL.filter(p => norm(p[0] + " " + p[3]).includes(q)) : VIEWS[current];
   const showBase = q || current === "vege" || current === "maison";
-  list.innerHTML = items.map(([name, big, small, desc, opt = "", base], i) => `
+  list.innerHTML = items.map(([name, big, small, desc, opt = "", base], i) => {
+    const photo = PHOTOS[name];
+    const short = name.replace(/^(La |L')/, "");
+    const long = short.length > 9 ? " is-long" : "";
+    const thumb = photo
+      ? `<button type="button" class="pz-ph" data-full="assets/img/pizzas/${photo}" aria-label="Voir la photo de ${esc(name)}"><img src="assets/img/pizzas/${photo}" alt="" width="720" height="720" loading="lazy" decoding="async"></button>`
+      : `<span class="pz-ph pz-type${base === "crème" ? " is-creme" : ""}${long}" aria-hidden="true"><span>${esc(short)}</span></span>`;
+    return `
     <li style="--i:${i}">
-      <div class="row">
-        <h4>${highlight(name, q)}${opt.includes("v") ? '<span class="leaf" role="img" aria-label="végétarienne"></span>' : ""}${opt.includes("n") ? '<span class="badge badge-new">Nouveauté</span>' : opt.includes("m") ? '<span class="badge">Maison</span>' : ""}</h4>
-        <span class="price"><small>Grande</small>${big} €</span>
-        <span class="price"><small>Petite</small>${small} €</span>
+      ${thumb}
+      <div class="pz-body">
+        <div class="row">
+          <h4>${highlight(name, q)}${opt.includes("v") ? '<span class="leaf" role="img" aria-label="végétarienne"></span>' : ""}${opt.includes("n") ? '<span class="badge badge-new">Nouveauté</span>' : opt.includes("m") ? '<span class="badge">Maison</span>' : ""}</h4>
+          <span class="price"><small>Grande</small>${big} €</span>
+          <span class="price"><small>Petite</small>${small} €</span>
+        </div>
+        <p>${showBase ? `<span class="base">Base ${base} · </span>` : ""}${highlight(desc, q)}</p>
       </div>
-      <p>${showBase ? `<span class="base">Base ${base} · </span>` : ""}${highlight(desc, q)}</p>
-    </li>`).join("");
+    </li>`;
+  }).join("");
   empty.hidden = items.length > 0;
 }
 tabs.forEach(btn => btn.addEventListener("click", () => {
@@ -175,6 +199,14 @@ document.querySelectorAll(".gallery button").forEach(b => b.addEventListener("cl
   lb.showModal();
 }));
 lb.addEventListener("click", () => lb.close());
+list.addEventListener("click", e => {
+  const b = e.target.closest(".pz-ph[data-full]");
+  if (!b) return;
+  const img = lb.querySelector("img");
+  img.src = b.dataset.full;
+  img.alt = b.getAttribute("aria-label").replace("Voir la photo de ", "Pizza ");
+  lb.showModal();
+});
 
 // ---------- Barre du haut, barre d'action, progression ----------
 (() => {
